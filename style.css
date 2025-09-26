@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(to bottom right, #6da3d6, #7a0427);
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+main {
+  background: linear-gradient(to right, #b1e872, #f4a700);
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+
+.media {
+  margin-bottom: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(175, 7, 7, 0.1);
+}
+
+video,
+audio {
+  width: 80%;
+  max-width: 80%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 5px;
+  background: #222;
+  color: #b828c5;
+}
